@@ -1,8 +1,8 @@
 # Snooze Excuse
 
-[![make.fun competition](https://img.shields.io/badge/make.fun-The%20Funniest%20One--Line%20Excuse%20for%20Hitting%20Snooze-blue)](https://make.fun/c/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-2a6ba582?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-2a6ba582)
-[![prize](https://img.shields.io/badge/prize-%242%20%C2%B7%20top%208-green)](https://make.fun/c/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-2a6ba582?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-2a6ba582)
-[![repo](https://img.shields.io/badge/github-dikadavidsatu%2Fsnooze--excuse--1216-black)](https://github.com/dikadavidsatu/snooze-excuse-1216?utm_source=make.fun&utm_medium=readme&utm_campaign=u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-2a6ba582)
+[![make.fun competition](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-2a6ba582.svg)](https://make.fun/c/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-2a6ba582?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-2a6ba582)
+[![rank](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-2a6ba582/dikadavidsatu/snooze-excuse-1216/rank.svg)](https://make.fun/c/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-2a6ba582?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-2a6ba582)
+[![reward](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-2a6ba582/dikadavidsatu/snooze-excuse-1216/reward.svg)](https://make.fun/c/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-2a6ba582?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-2a6ba582)
 
 An entry for the make.fun competition
 [The Funniest One-Line Excuse for Hitting Snooze](https://make.fun/c/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-2a6ba582?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-2a6ba582)
